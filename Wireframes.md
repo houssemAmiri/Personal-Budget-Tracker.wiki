@@ -82,3 +82,5 @@
 * **Icons**: Simple, flat design icons that are easily recognizable.
 
 This layout will offer a user-friendly experience, making tracking and managing personal finances easy.
+
+[Link to figma](https://www.figma.com/design/90eT8FgtQ7BfEmEaRkpwth/Personal-Budget-App-Wireframe?t=u0r2q5eLP5BEcqcA-1)
